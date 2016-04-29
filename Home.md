@@ -3,10 +3,10 @@
 This is a project for PB138 Modern Markup Languages and Their Applications at the Faculty of Informatics at Masaryk University. It's aim is to create a tool that will be able to convert log4j configuration from properties to XML and back. 
 
 ## Team
-Lukáš Farkaš
+**Lukáš Farkaš**
 
-Karel Hanák _(khgreav)_
+**Karel Hanák** (khgreav)
 
-Jakub Schwan _(Schwanj)_
+**Jakub Schwan **(Schwanj
 
-Petr Vacek _(givelin)_
+**Petr Vacek **(givelin)
