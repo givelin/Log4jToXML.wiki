@@ -7,6 +7,6 @@ This is a project for PB138 Modern Markup Languages and Their Applications at th
 
 **Karel Hanák** (khgreav)
 
-**Jakub Schwan **(Schwanj
+**Jakub Schwan** (Schwanj)
 
-**Petr Vacek **(givelin)
+**Petr Vacek** (givelin)
