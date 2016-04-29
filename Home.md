@@ -1,0 +1,12 @@
+# Log4jToXML
+## Description
+This is a project for PB138 Modern Markup Languages and Their Applications at the Faculty of Informatics at Masaryk University. It's aim is to create a tool that will be able to convert log4j configuration from properties to XML and back. 
+
+## Team
+Lukáš Farkaš
+
+Karel Hanák
+
+Jakub Schwan
+
+Petr Vacek
