@@ -5,8 +5,8 @@ This is a project for PB138 Modern Markup Languages and Their Applications at th
 ## Team
 Lukáš Farkaš
 
-Karel Hanák
+Karel Hanák _(khgreav)_
 
-Jakub Schwan
+Jakub Schwan _(Schwanj)_
 
-Petr Vacek
+Petr Vacek _(givelin)_
