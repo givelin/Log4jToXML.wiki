@@ -15,5 +15,5 @@ Using either one of them you can define three main components: Loggers, Appender
 **How it works**  
 * First, user is asked for input and output files. Output file is optional and if not specified, the application will create one. The input file is checked for valid file type (in this case properties or xml file).
 * The app then loads the properties or xml file into memory as either org.w3c.dom.Document or java.util.Properties. 
-* Depending on the file type, the app chooses either properties or xml parser. If the input file is xml document, it is validated using a template. If the input file is a properties file, it is converted to xml structure and then validated using the same template.
+* Depending on the file type, the app chooses either properties or xml parser. If the input file is xml document, it is validated using a template and then converted to properties file. If the input file is a properties file, it is converted to xml structure and then validated using the same template.
 * Lastly, the converted content is saved to an output file either specified by the user or created by the app.
