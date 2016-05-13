@@ -13,7 +13,7 @@ There are three ways to configure log4j:
 Using either one of them you can define three main components: Loggers, Appenders and Layouts. These components work together to allow developers to log messages according to message type and level, choose how they're formatted and where they're reported to while a program is running. The log4j.properties file is a log4j configuration file which keeps properties in key-value pairs, whereas log4j.xml keeps properties in nodes organised in tree-structure.
 
 **How it works**  
-* First, user is asked for file to be converted, which is in turn checked if is valid file type (either .properties or .xml). If the input file type is .xml, validity check using log4j.dtd is then performed. 
-* The application then loads the properties or xml file into memory as either org.w3c.dom.Document or java.util.Properties. 
-* Next, we use properties or xml parser, for properties we load the file into property object, for xml we load it into document object. 
-* Lastly, the output file is either created or given by the user.
+* First, user is asked for an input and output file. Output file is optional and if not specified, the application will create. The input file is checked for valid file type (in this case properties or xml file).
+* The app then loads the properties or xml file into memory as either org.w3c.dom.Document or java.util.Properties. 
+* Depending on the file type, the app chooses either properties or xml parser. If the input file is xml document, it is validated using a template. If the input file is a properties file, it is converted to xml structure and then validated using the same template.
+* Lastly, the converted content is saved to an output file either specified by the user or created by the app.
