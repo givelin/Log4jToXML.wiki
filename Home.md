@@ -19,3 +19,5 @@ This is a project for PB138 Modern Markup Languages and Their Applications at th
 **[Karel Hanák](https://github.com/givelin/Log4jToXML/blob/master/reports/xml-schema-report.xml)**
 
 **[Jakub Schwan](https://github.com/givelin/Log4jToXML/blob/master/reports/final-report.xml)**
+
+**[Petr Vacek](https://github.com/givelin/Log4jToXML/blob/master/reports/report_PV.xml)**
