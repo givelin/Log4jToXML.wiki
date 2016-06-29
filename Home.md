@@ -10,3 +10,6 @@ This is a project for PB138 Modern Markup Languages and Their Applications at th
 **Jakub Schwan** (Schwanj)
 
 **Petr Vacek** (givelin)
+
+## Final Reports
+**[Karel Hanák](https://github.com/givelin/Log4jToXML/blob/master/reports/xml-schema-report.xml)**
