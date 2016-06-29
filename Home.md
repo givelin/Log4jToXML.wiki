@@ -11,5 +11,9 @@ This is a project for PB138 Modern Markup Languages and Their Applications at th
 
 **Petr Vacek** (givelin)
 
+## Supervisor
+
+**[RNDr. Filip Nguyen](https://github.com/nguyenfilip)**
+
 ## Final Reports
 **[Karel Hanák](https://github.com/givelin/Log4jToXML/blob/master/reports/xml-schema-report.xml)**
